@@ -1,0 +1,17 @@
+<map id="include/Layer.h" name="include/Layer.h">
+<area shape="rect" id="Node000001" title="Абстрактный базовый класс для всех слоёв нейросети." alt="" coords="185,5,295,31"/>
+<area shape="rect" id="Node000002" href="$DenseLayer_8h.html" title="Полносвязный (Dense) слой с активацией ReLU." alt="" coords="5,79,152,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="203,39,106,81,104,76,201,34"/>
+<area shape="rect" id="Node000005" href="$Network_8h.html" title="Нейронная сеть — главный класс проекта." alt="" coords="177,79,303,104"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="243,44,243,79,237,79,237,44"/>
+<area shape="rect" id="Node000006" href="$SoftmaxLayer_8h.html" title="Выходной слой с активацией Softmax." alt="" coords="327,79,486,104"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="280,34,380,76,378,81,278,38"/>
+<area shape="rect" id="Node000003" href="$DenseLayer_8cpp.html" title="Реализация полносвязного слоя с ReLU." alt="" coords="9,152,148,177"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="81,118,81,152,76,152,76,118"/>
+<area shape="rect" id="Node000004" href="$Network_8cpp.html" title="Реализация нейронной сети (обучение, предсказание, сериализация)." alt="" coords="181,152,299,177"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="118,107,215,149,213,154,116,112"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="243,118,243,152,237,152,237,118"/>
+<area shape="poly" id="edge7_Node000006_Node000004" title=" " alt="" coords="368,112,268,154,266,149,366,107"/>
+<area shape="rect" id="Node000007" href="$SoftmaxLayer_8cpp.html" title="Реализация выходного Softmax&#45;слоя." alt="" coords="332,152,481,177"/>
+<area shape="poly" id="edge8_Node000006_Node000007" title=" " alt="" coords="409,118,409,152,404,152,404,118"/>
+</map>

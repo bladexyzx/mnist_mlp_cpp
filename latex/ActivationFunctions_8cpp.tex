@@ -1,0 +1,37 @@
+\doxysection{src/\+Activation\+Functions.cpp File Reference}
+\hypertarget{ActivationFunctions_8cpp}{}\label{ActivationFunctions_8cpp}\index{src/ActivationFunctions.cpp@{src/ActivationFunctions.cpp}}
+
+
+Реализация функций активации (Re\+LU, Softmax).  
+
+
+{\ttfamily \#include "{}Activation\+Functions.\+h"{}}\newline
+{\ttfamily \#include $<$cmath$>$}\newline
+{\ttfamily \#include $<$algorithm$>$}\newline
+Include dependency graph for Activation\+Functions.\+cpp\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=328pt]{ActivationFunctions_8cpp__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Namespaces}
+\begin{DoxyCompactItemize}
+\item 
+namespace \mbox{\hyperlink{namespaceActivation}{Activation}}
+\begin{DoxyCompactList}\small\item\em Функции активации. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+double \mbox{\hyperlink{namespaceActivation_a03393094e0cc25aecb5a932e5ac4184e}{Activation\+::relu}} (double x)
+\begin{DoxyCompactList}\small\item\em Rectified Linear Unit\+: max(0, x). \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{namespaceActivation_a7cff8d8ea151650ab2cd0475d6b7c9e4}{Activation\+::relu\+\_\+derivative}} (double x)
+\begin{DoxyCompactList}\small\item\em Производная Re\+LU (субградиент в нуле = 0). \end{DoxyCompactList}\item 
+\mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} \mbox{\hyperlink{namespaceActivation_a90b1522edd6347410fff181a67739515}{Activation\+::softmax}} (const \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} \&z)
+\begin{DoxyCompactList}\small\item\em Softmax — преобразует вектор логитов в вероятности. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Реализация функций активации (Re\+LU, Softmax). 
+

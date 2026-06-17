@@ -1,0 +1,116 @@
+\doxysection{Activation Namespace Reference}
+\hypertarget{namespaceActivation}{}\label{namespaceActivation}\index{Activation@{Activation}}
+
+
+Функции активации.  
+
+
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+double \mbox{\hyperlink{namespaceActivation_a03393094e0cc25aecb5a932e5ac4184e}{relu}} (double x)
+\begin{DoxyCompactList}\small\item\em Rectified Linear Unit\+: max(0, x). \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{namespaceActivation_a7cff8d8ea151650ab2cd0475d6b7c9e4}{relu\+\_\+derivative}} (double x)
+\begin{DoxyCompactList}\small\item\em Производная Re\+LU (субградиент в нуле = 0). \end{DoxyCompactList}\item 
+\mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} \mbox{\hyperlink{namespaceActivation_a90b1522edd6347410fff181a67739515}{softmax}} (const \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} \&z)
+\begin{DoxyCompactList}\small\item\em Softmax — преобразует вектор логитов в вероятности. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Функции активации. 
+
+\doxysubsection{Function Documentation}
+\Hypertarget{namespaceActivation_a03393094e0cc25aecb5a932e5ac4184e}\label{namespaceActivation_a03393094e0cc25aecb5a932e5ac4184e} 
+\index{Activation@{Activation}!relu@{relu}}
+\index{relu@{relu}!Activation@{Activation}}
+\doxysubsubsection{\texorpdfstring{relu()}{relu()}}
+{\footnotesize\ttfamily double Activation\+::relu (\begin{DoxyParamCaption}\item[{double}]{x }\end{DoxyParamCaption})}
+
+
+
+Rectified Linear Unit\+: max(0, x). 
+
+Rectified Linear Unit\+: max(0, x).  
+
+
+\begin{DoxyParams}{Parameters}
+{\em x} & Входное значение. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+x, если x \texorpdfstring{$>$}{>} 0, иначе 0.
+\end{DoxyReturn}
+
+
+
+\begin{DoxyParams}{Parameters}
+{\em x} & Входное значение. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+x, если x \texorpdfstring{$>$}{>} 0, иначе 0.
+\end{DoxyReturn}
+\Hypertarget{namespaceActivation_a7cff8d8ea151650ab2cd0475d6b7c9e4}\label{namespaceActivation_a7cff8d8ea151650ab2cd0475d6b7c9e4} 
+\index{Activation@{Activation}!relu\_derivative@{relu\_derivative}}
+\index{relu\_derivative@{relu\_derivative}!Activation@{Activation}}
+\doxysubsubsection{\texorpdfstring{relu\_derivative()}{relu\_derivative()}}
+{\footnotesize\ttfamily double Activation\+::relu\+\_\+derivative (\begin{DoxyParamCaption}\item[{double}]{x }\end{DoxyParamCaption})}
+
+
+
+Производная Re\+LU (субградиент в нуле = 0). 
+
+Производная Re\+LU (субградиент в нуле = 0).  
+
+
+\begin{DoxyParams}{Parameters}
+{\em x} & Входное значение (до активации). \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+1.\+0, если x \texorpdfstring{$>$}{>} 0, иначе 0.\+0.
+\end{DoxyReturn}
+
+
+
+\begin{DoxyParams}{Parameters}
+{\em x} & Входное значение (до активации). \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+1.\+0, если x \texorpdfstring{$>$}{>} 0, иначе 0.\+0.
+\end{DoxyReturn}
+\Hypertarget{namespaceActivation_a90b1522edd6347410fff181a67739515}\label{namespaceActivation_a90b1522edd6347410fff181a67739515} 
+\index{Activation@{Activation}!softmax@{softmax}}
+\index{softmax@{softmax}!Activation@{Activation}}
+\doxysubsubsection{\texorpdfstring{softmax()}{softmax()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} Activation\+::softmax (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} \&}]{z }\end{DoxyParamCaption})}
+
+
+
+Softmax — преобразует вектор логитов в вероятности. 
+
+Softmax — преобразует вектор логитов в вероятности.  
+
+Использует сдвиг на max для числовой стабильности.
+
+
+\begin{DoxyParams}{Parameters}
+{\em z} & Вектор входных значений (логитов). \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Вектор вероятностей, сумма элементов = 1.
+\end{DoxyReturn}
+
+
+Использует сдвиг на max для числовой стабильности.
+
+
+\begin{DoxyParams}{Parameters}
+{\em z} & Вектор входных значений (логитов). \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Вектор вероятностей, сумма элементов = 1.
+\end{DoxyReturn}

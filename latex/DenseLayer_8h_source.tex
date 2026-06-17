@@ -1,0 +1,39 @@
+\doxysection{Dense\+Layer.\+h}
+\hypertarget{DenseLayer_8h_source}{}\label{DenseLayer_8h_source}\index{include/DenseLayer.h@{include/DenseLayer.h}}
+\mbox{\hyperlink{DenseLayer_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Layer_8h}{Layer.h}}"{}}}
+\DoxyCodeLine{00008\ }
+\DoxyCodeLine{00015\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classDenseLayer}{DenseLayer}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{classLayer}{Layer}}\ \{}
+\DoxyCodeLine{00016\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00022\ \ \ \ \ \mbox{\hyperlink{classDenseLayer}{DenseLayer}}(\textcolor{keywordtype}{int}\ input\_size,\ \textcolor{keywordtype}{int}\ output\_size);}
+\DoxyCodeLine{00023\ }
+\DoxyCodeLine{00024\ \ \ \ \ \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}}\ \mbox{\hyperlink{classDenseLayer_a8fefcef5539f6967c70ad75013715be8}{forward}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}}\&\ input)\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00025\ \ \ \ \ \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}}\ \mbox{\hyperlink{classDenseLayer_ad3fafef907eb792bbf158f4bdfa2ddb5}{backward}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}}\&\ grad\_output)\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00026\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classDenseLayer_a6e3a295e3f5e7bd997ad698931e55ffe}{apply\_gradients}}(\textcolor{keywordtype}{double}\ learning\_rate,\ \textcolor{keywordtype}{int}\ batch\_size)\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00027\ }
+\DoxyCodeLine{00028\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classDenseLayer_a30989a1e22871559042c2ececff68c85}{save}}(std::ofstream\&\ out)\ \textcolor{keyword}{const\ override};}
+\DoxyCodeLine{00029\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classDenseLayer_a09cac4e18d70719201c8b52da012dd1f}{load}}(std::ifstream\&\ in)\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00030\ }
+\DoxyCodeLine{00031\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classDenseLayer_a3ec3f924a094a902a36438148d7a74f4}{get\_type}}()\textcolor{keyword}{\ const\ override\ }\{\ \textcolor{keywordflow}{return}\ 0;\ \}}
+\DoxyCodeLine{00032\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classDenseLayer_af9942594969e1377d4d6f6fc6941eb94}{get\_input\_size}}()\textcolor{keyword}{\ const\ override\ }\{\ \textcolor{keywordflow}{return}\ input\_size\_;\ \}}
+\DoxyCodeLine{00033\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classDenseLayer_aa0ad00735bae3787d8f4ffbc89110339}{get\_output\_size}}()\textcolor{keyword}{\ const\ override\ }\{\ \textcolor{keywordflow}{return}\ output\_size\_;\ \}}
+\DoxyCodeLine{00034\ }
+\DoxyCodeLine{00035\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00036\ \ \ \ \ \textcolor{keywordtype}{int}\ input\_size\_;}
+\DoxyCodeLine{00037\ \ \ \ \ \textcolor{keywordtype}{int}\ output\_size\_;}
+\DoxyCodeLine{00038\ }
+\DoxyCodeLine{00039\ \ \ \ \ \mbox{\hyperlink{Types_8h_a78e8c65a563a19e3682a0859f07e4519}{Mat}}\ weights\_;\ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00040\ \ \ \ \ \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}}\ biases\_;\ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00041\ }
+\DoxyCodeLine{00042\ \ \ \ \ \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}}\ last\_input\_;\ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00043\ \ \ \ \ \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}}\ last\_z\_;\ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00044\ }
+\DoxyCodeLine{00045\ \ \ \ \ \mbox{\hyperlink{Types_8h_a78e8c65a563a19e3682a0859f07e4519}{Mat}}\ grad\_weights\_;\ \ \ \ \ \ }
+\DoxyCodeLine{00046\ \ \ \ \ \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}}\ grad\_biases\_;\ \ \ \ \ \ \ }
+\DoxyCodeLine{00047\ \};}
+
+\end{DoxyCode}

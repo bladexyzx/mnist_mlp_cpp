@@ -1,0 +1,212 @@
+\doxysection{Dense\+Layer Class Reference}
+\hypertarget{classDenseLayer}{}\label{classDenseLayer}\index{DenseLayer@{DenseLayer}}
+
+
+Полносвязный слой\+: output = Re\+LU(W · input + b).  
+
+
+
+
+{\ttfamily \#include $<$Dense\+Layer.\+h$>$}
+
+
+
+Inheritance diagram for Dense\+Layer\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=149pt]{classDenseLayer__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Dense\+Layer\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=149pt]{classDenseLayer__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classDenseLayer_a8d3b0cc02039f4fe0d14ec841e2bac50}{Dense\+Layer}} (int input\+\_\+size, int output\+\_\+size)
+\begin{DoxyCompactList}\small\item\em Создаёт полносвязный слой. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} \mbox{\hyperlink{classDenseLayer_a8fefcef5539f6967c70ad75013715be8}{forward}} (const \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} \&input) override
+\item 
+\mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} \mbox{\hyperlink{classDenseLayer_ad3fafef907eb792bbf158f4bdfa2ddb5}{backward}} (const \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} \&grad\+\_\+output) override
+\item 
+void \mbox{\hyperlink{classDenseLayer_a6e3a295e3f5e7bd997ad698931e55ffe}{apply\+\_\+gradients}} (double learning\+\_\+rate, int batch\+\_\+size) override
+\item 
+void \mbox{\hyperlink{classDenseLayer_a30989a1e22871559042c2ececff68c85}{save}} (std\+::ofstream \&out) const override
+\item 
+void \mbox{\hyperlink{classDenseLayer_a09cac4e18d70719201c8b52da012dd1f}{load}} (std\+::ifstream \&in) override
+\item 
+int \mbox{\hyperlink{classDenseLayer_a3ec3f924a094a902a36438148d7a74f4}{get\+\_\+type}} () const override
+\begin{DoxyCompactList}\small\item\em Возвращает числовой идентификатор типа слоя. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classDenseLayer_af9942594969e1377d4d6f6fc6941eb94}{get\+\_\+input\+\_\+size}} () const override
+\begin{DoxyCompactList}\small\item\em Количество входов слоя. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classDenseLayer_aa0ad00735bae3787d8f4ffbc89110339}{get\+\_\+output\+\_\+size}} () const override
+\begin{DoxyCompactList}\small\item\em Количество выходов слоя. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Полносвязный слой\+: output = Re\+LU(W · input + b). 
+
+Каждый нейрон связан с каждым входом. Веса инициализируются методом He initialization для корректной работы с Re\+LU. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classDenseLayer_a8d3b0cc02039f4fe0d14ec841e2bac50}\label{classDenseLayer_a8d3b0cc02039f4fe0d14ec841e2bac50} 
+\index{DenseLayer@{DenseLayer}!DenseLayer@{DenseLayer}}
+\index{DenseLayer@{DenseLayer}!DenseLayer@{DenseLayer}}
+\doxysubsubsection{\texorpdfstring{DenseLayer()}{DenseLayer()}}
+{\footnotesize\ttfamily Dense\+Layer\+::\+Dense\+Layer (\begin{DoxyParamCaption}\item[{int}]{input\+\_\+size,  }\item[{int}]{output\+\_\+size }\end{DoxyParamCaption})}
+
+
+
+Создаёт полносвязный слой. 
+
+Создаёт полносвязный слой.  
+
+
+\begin{DoxyParams}{Parameters}
+{\em input\+\_\+size} & Количество входов (нейронов предыдущего слоя). \\
+\hline
+{\em output\+\_\+size} & Количество нейронов в этом слое.\\
+\hline
+\end{DoxyParams}
+
+
+
+\begin{DoxyParams}{Parameters}
+{\em input\+\_\+size} & Количество входов (нейронов предыдущего слоя). \\
+\hline
+{\em output\+\_\+size} & Количество нейронов в этом слое.\\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classDenseLayer_a6e3a295e3f5e7bd997ad698931e55ffe}\label{classDenseLayer_a6e3a295e3f5e7bd997ad698931e55ffe} 
+\index{DenseLayer@{DenseLayer}!apply\_gradients@{apply\_gradients}}
+\index{apply\_gradients@{apply\_gradients}!DenseLayer@{DenseLayer}}
+\doxysubsubsection{\texorpdfstring{apply\_gradients()}{apply\_gradients()}}
+{\footnotesize\ttfamily void Dense\+Layer\+::apply\+\_\+gradients (\begin{DoxyParamCaption}\item[{double}]{learning\+\_\+rate,  }\item[{int}]{batch\+\_\+size }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+
+
+
+
+Implements \mbox{\hyperlink{classLayer_a2ffd2bb216ca2e8d1fad2e0d7d059a9d}{Layer}}.
+
+\Hypertarget{classDenseLayer_ad3fafef907eb792bbf158f4bdfa2ddb5}\label{classDenseLayer_ad3fafef907eb792bbf158f4bdfa2ddb5} 
+\index{DenseLayer@{DenseLayer}!backward@{backward}}
+\index{backward@{backward}!DenseLayer@{DenseLayer}}
+\doxysubsubsection{\texorpdfstring{backward()}{backward()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} Dense\+Layer\+::backward (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} \&}]{grad\+\_\+output }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+
+
+
+
+Implements \mbox{\hyperlink{classLayer_a7ab9d24015fffb4960f37d5db18e2fad}{Layer}}.
+
+\Hypertarget{classDenseLayer_a8fefcef5539f6967c70ad75013715be8}\label{classDenseLayer_a8fefcef5539f6967c70ad75013715be8} 
+\index{DenseLayer@{DenseLayer}!forward@{forward}}
+\index{forward@{forward}!DenseLayer@{DenseLayer}}
+\doxysubsubsection{\texorpdfstring{forward()}{forward()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} Dense\+Layer\+::forward (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} \&}]{input }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+
+
+
+
+Implements \mbox{\hyperlink{classLayer_a8457ce2b915096e415caa6340300d323}{Layer}}.
+
+\Hypertarget{classDenseLayer_af9942594969e1377d4d6f6fc6941eb94}\label{classDenseLayer_af9942594969e1377d4d6f6fc6941eb94} 
+\index{DenseLayer@{DenseLayer}!get\_input\_size@{get\_input\_size}}
+\index{get\_input\_size@{get\_input\_size}!DenseLayer@{DenseLayer}}
+\doxysubsubsection{\texorpdfstring{get\_input\_size()}{get\_input\_size()}}
+{\footnotesize\ttfamily int Dense\+Layer\+::get\+\_\+input\+\_\+size (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Количество входов слоя. 
+
+
+
+Implements \mbox{\hyperlink{classLayer_afd777585b721cd5ceb1c62a47d4fb7e7}{Layer}}.
+
+\Hypertarget{classDenseLayer_aa0ad00735bae3787d8f4ffbc89110339}\label{classDenseLayer_aa0ad00735bae3787d8f4ffbc89110339} 
+\index{DenseLayer@{DenseLayer}!get\_output\_size@{get\_output\_size}}
+\index{get\_output\_size@{get\_output\_size}!DenseLayer@{DenseLayer}}
+\doxysubsubsection{\texorpdfstring{get\_output\_size()}{get\_output\_size()}}
+{\footnotesize\ttfamily int Dense\+Layer\+::get\+\_\+output\+\_\+size (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Количество выходов слоя. 
+
+
+
+Implements \mbox{\hyperlink{classLayer_aa86fb41e5f6531772bbedaba7543408d}{Layer}}.
+
+\Hypertarget{classDenseLayer_a3ec3f924a094a902a36438148d7a74f4}\label{classDenseLayer_a3ec3f924a094a902a36438148d7a74f4} 
+\index{DenseLayer@{DenseLayer}!get\_type@{get\_type}}
+\index{get\_type@{get\_type}!DenseLayer@{DenseLayer}}
+\doxysubsubsection{\texorpdfstring{get\_type()}{get\_type()}}
+{\footnotesize\ttfamily int Dense\+Layer\+::get\+\_\+type (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Возвращает числовой идентификатор типа слоя. 
+
+\begin{DoxyReturn}{Returns}
+0 — Dense, 1 — Softmax. 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{classLayer_a56f388cc14bffd8a41e2df827f8c20d5}{Layer}}.
+
+\Hypertarget{classDenseLayer_a09cac4e18d70719201c8b52da012dd1f}\label{classDenseLayer_a09cac4e18d70719201c8b52da012dd1f} 
+\index{DenseLayer@{DenseLayer}!load@{load}}
+\index{load@{load}!DenseLayer@{DenseLayer}}
+\doxysubsubsection{\texorpdfstring{load()}{load()}}
+{\footnotesize\ttfamily void Dense\+Layer\+::load (\begin{DoxyParamCaption}\item[{std\+::ifstream \&}]{in }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+
+
+
+
+Implements \mbox{\hyperlink{classLayer_ad35575da326d7bac70e4d38ed20ee67b}{Layer}}.
+
+\Hypertarget{classDenseLayer_a30989a1e22871559042c2ececff68c85}\label{classDenseLayer_a30989a1e22871559042c2ececff68c85} 
+\index{DenseLayer@{DenseLayer}!save@{save}}
+\index{save@{save}!DenseLayer@{DenseLayer}}
+\doxysubsubsection{\texorpdfstring{save()}{save()}}
+{\footnotesize\ttfamily void Dense\+Layer\+::save (\begin{DoxyParamCaption}\item[{std\+::ofstream \&}]{out }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+
+
+
+
+Implements \mbox{\hyperlink{classLayer_a2409da4d4548ae464822712e39031ca0}{Layer}}.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+include/\mbox{\hyperlink{DenseLayer_8h}{Dense\+Layer.\+h}}\item 
+src/\mbox{\hyperlink{DenseLayer_8cpp}{Dense\+Layer.\+cpp}}\end{DoxyCompactItemize}

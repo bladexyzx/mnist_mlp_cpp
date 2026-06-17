@@ -1,0 +1,7 @@
+<map id="include/DenseLayer.h" name="include/DenseLayer.h">
+<area shape="rect" id="Node000001" title="Полносвязный (Dense) слой с активацией ReLU." alt="" coords="77,5,224,31"/>
+<area shape="rect" id="Node000002" href="$DenseLayer_8cpp.html" title="Реализация полносвязного слоя с ReLU." alt="" coords="5,79,144,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="130,42,89,80,85,76,127,38"/>
+<area shape="rect" id="Node000003" href="$Network_8cpp.html" title="Реализация нейронной сети (обучение, предсказание, сериализация)." alt="" coords="169,79,287,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="175,38,217,76,214,80,171,42"/>
+</map>

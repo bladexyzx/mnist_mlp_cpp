@@ -1,0 +1,201 @@
+\doxysection{Layer Class Reference}
+\hypertarget{classLayer}{}\label{classLayer}\index{Layer@{Layer}}
+
+
+Базовый (абстрактный) класс слоя.  
+
+
+
+
+{\ttfamily \#include $<$Layer.\+h$>$}
+
+
+
+Inheritance diagram for Layer\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=244pt]{classLayer__inherit__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+virtual \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} \mbox{\hyperlink{classLayer_a8457ce2b915096e415caa6340300d323}{forward}} (const \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} \&input)=0
+\begin{DoxyCompactList}\small\item\em Прямой проход\+: вычисляет выход слоя. \end{DoxyCompactList}\item 
+virtual \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} \mbox{\hyperlink{classLayer_a7ab9d24015fffb4960f37d5db18e2fad}{backward}} (const \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} \&grad\+\_\+output)=0
+\begin{DoxyCompactList}\small\item\em Обратный проход\+: вычисляет и накапливает градиенты. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{classLayer_a2ffd2bb216ca2e8d1fad2e0d7d059a9d}{apply\+\_\+gradients}} (double learning\+\_\+rate, int batch\+\_\+size)=0
+\begin{DoxyCompactList}\small\item\em Применяет накопленные градиенты (SGD) и обнуляет накопители. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{classLayer_a2409da4d4548ae464822712e39031ca0}{save}} (std\+::ofstream \&out) const =0
+\begin{DoxyCompactList}\small\item\em Сериализует веса слоя в бинарный поток. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{classLayer_ad35575da326d7bac70e4d38ed20ee67b}{load}} (std\+::ifstream \&in)=0
+\begin{DoxyCompactList}\small\item\em Загружает веса слоя из бинарного потока. \end{DoxyCompactList}\item 
+virtual int \mbox{\hyperlink{classLayer_a56f388cc14bffd8a41e2df827f8c20d5}{get\+\_\+type}} () const =0
+\begin{DoxyCompactList}\small\item\em Возвращает числовой идентификатор типа слоя. \end{DoxyCompactList}\item 
+virtual int \mbox{\hyperlink{classLayer_afd777585b721cd5ceb1c62a47d4fb7e7}{get\+\_\+input\+\_\+size}} () const =0
+\begin{DoxyCompactList}\small\item\em Количество входов слоя. \end{DoxyCompactList}\item 
+virtual int \mbox{\hyperlink{classLayer_aa86fb41e5f6531772bbedaba7543408d}{get\+\_\+output\+\_\+size}} () const =0
+\begin{DoxyCompactList}\small\item\em Количество выходов слоя. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Базовый (абстрактный) класс слоя. 
+
+Определяет интерфейс, который обязан реализовать каждый слой (\doxylink{classDenseLayer}{Dense\+Layer}, \doxylink{classSoftmaxLayer}{Softmax\+Layer} и т.\+д.). Позволяет \doxylink{classNetwork}{Network} работать с любым слоем через указатель Layer\texorpdfstring{$\ast$}{*}. 
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classLayer_a2ffd2bb216ca2e8d1fad2e0d7d059a9d}\label{classLayer_a2ffd2bb216ca2e8d1fad2e0d7d059a9d} 
+\index{Layer@{Layer}!apply\_gradients@{apply\_gradients}}
+\index{apply\_gradients@{apply\_gradients}!Layer@{Layer}}
+\doxysubsubsection{\texorpdfstring{apply\_gradients()}{apply\_gradients()}}
+{\footnotesize\ttfamily virtual void Layer\+::apply\+\_\+gradients (\begin{DoxyParamCaption}\item[{double}]{learning\+\_\+rate,  }\item[{int}]{batch\+\_\+size }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Применяет накопленные градиенты (SGD) и обнуляет накопители. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em learning\+\_\+rate} & Скорость обучения. \\
+\hline
+{\em batch\+\_\+size} & Размер батча (для усреднения). \\
+\hline
+\end{DoxyParams}
+
+
+Implemented in \mbox{\hyperlink{classDenseLayer_a6e3a295e3f5e7bd997ad698931e55ffe}{Dense\+Layer}}, and \mbox{\hyperlink{classSoftmaxLayer_a9ca18b2af859086e07b7036f71ccd7f5}{Softmax\+Layer}}.
+
+\Hypertarget{classLayer_a7ab9d24015fffb4960f37d5db18e2fad}\label{classLayer_a7ab9d24015fffb4960f37d5db18e2fad} 
+\index{Layer@{Layer}!backward@{backward}}
+\index{backward@{backward}!Layer@{Layer}}
+\doxysubsubsection{\texorpdfstring{backward()}{backward()}}
+{\footnotesize\ttfamily virtual \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} Layer\+::backward (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} \&}]{grad\+\_\+output }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Обратный проход\+: вычисляет и накапливает градиенты. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em grad\+\_\+output} & Градиент ошибки от следующего слоя. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Градиент ошибки для предыдущего слоя. 
+\end{DoxyReturn}
+
+
+Implemented in \mbox{\hyperlink{classDenseLayer_ad3fafef907eb792bbf158f4bdfa2ddb5}{Dense\+Layer}}, and \mbox{\hyperlink{classSoftmaxLayer_af5d7019ea7bc74dfae97d010aaee9064}{Softmax\+Layer}}.
+
+\Hypertarget{classLayer_a8457ce2b915096e415caa6340300d323}\label{classLayer_a8457ce2b915096e415caa6340300d323} 
+\index{Layer@{Layer}!forward@{forward}}
+\index{forward@{forward}!Layer@{Layer}}
+\doxysubsubsection{\texorpdfstring{forward()}{forward()}}
+{\footnotesize\ttfamily virtual \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} Layer\+::forward (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} \&}]{input }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Прямой проход\+: вычисляет выход слоя. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em input} & Входной вектор. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Выходной вектор. 
+\end{DoxyReturn}
+
+
+Implemented in \mbox{\hyperlink{classDenseLayer_a8fefcef5539f6967c70ad75013715be8}{Dense\+Layer}}, and \mbox{\hyperlink{classSoftmaxLayer_aa8d28871bb6e10a5486f2d5368443447}{Softmax\+Layer}}.
+
+\Hypertarget{classLayer_afd777585b721cd5ceb1c62a47d4fb7e7}\label{classLayer_afd777585b721cd5ceb1c62a47d4fb7e7} 
+\index{Layer@{Layer}!get\_input\_size@{get\_input\_size}}
+\index{get\_input\_size@{get\_input\_size}!Layer@{Layer}}
+\doxysubsubsection{\texorpdfstring{get\_input\_size()}{get\_input\_size()}}
+{\footnotesize\ttfamily virtual int Layer\+::get\+\_\+input\+\_\+size (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Количество входов слоя. 
+
+
+
+Implemented in \mbox{\hyperlink{classDenseLayer_af9942594969e1377d4d6f6fc6941eb94}{Dense\+Layer}}, and \mbox{\hyperlink{classSoftmaxLayer_aaa203f65a36ba17b5e57967fcfd02d97}{Softmax\+Layer}}.
+
+\Hypertarget{classLayer_aa86fb41e5f6531772bbedaba7543408d}\label{classLayer_aa86fb41e5f6531772bbedaba7543408d} 
+\index{Layer@{Layer}!get\_output\_size@{get\_output\_size}}
+\index{get\_output\_size@{get\_output\_size}!Layer@{Layer}}
+\doxysubsubsection{\texorpdfstring{get\_output\_size()}{get\_output\_size()}}
+{\footnotesize\ttfamily virtual int Layer\+::get\+\_\+output\+\_\+size (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Количество выходов слоя. 
+
+
+
+Implemented in \mbox{\hyperlink{classDenseLayer_aa0ad00735bae3787d8f4ffbc89110339}{Dense\+Layer}}, and \mbox{\hyperlink{classSoftmaxLayer_a25d55d9d167f2be3c0f5febf6629eeef}{Softmax\+Layer}}.
+
+\Hypertarget{classLayer_a56f388cc14bffd8a41e2df827f8c20d5}\label{classLayer_a56f388cc14bffd8a41e2df827f8c20d5} 
+\index{Layer@{Layer}!get\_type@{get\_type}}
+\index{get\_type@{get\_type}!Layer@{Layer}}
+\doxysubsubsection{\texorpdfstring{get\_type()}{get\_type()}}
+{\footnotesize\ttfamily virtual int Layer\+::get\+\_\+type (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Возвращает числовой идентификатор типа слоя. 
+
+\begin{DoxyReturn}{Returns}
+0 — Dense, 1 — Softmax. 
+\end{DoxyReturn}
+
+
+Implemented in \mbox{\hyperlink{classDenseLayer_a3ec3f924a094a902a36438148d7a74f4}{Dense\+Layer}}, and \mbox{\hyperlink{classSoftmaxLayer_ad571b306ff9a2cc03cb7b8b7a9bfb6cc}{Softmax\+Layer}}.
+
+\Hypertarget{classLayer_ad35575da326d7bac70e4d38ed20ee67b}\label{classLayer_ad35575da326d7bac70e4d38ed20ee67b} 
+\index{Layer@{Layer}!load@{load}}
+\index{load@{load}!Layer@{Layer}}
+\doxysubsubsection{\texorpdfstring{load()}{load()}}
+{\footnotesize\ttfamily virtual void Layer\+::load (\begin{DoxyParamCaption}\item[{std\+::ifstream \&}]{in }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Загружает веса слоя из бинарного потока. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em in} & Входной файловый поток. \\
+\hline
+\end{DoxyParams}
+
+
+Implemented in \mbox{\hyperlink{classDenseLayer_a09cac4e18d70719201c8b52da012dd1f}{Dense\+Layer}}, and \mbox{\hyperlink{classSoftmaxLayer_a8e5738f8f257c0f2281d637fffcdd593}{Softmax\+Layer}}.
+
+\Hypertarget{classLayer_a2409da4d4548ae464822712e39031ca0}\label{classLayer_a2409da4d4548ae464822712e39031ca0} 
+\index{Layer@{Layer}!save@{save}}
+\index{save@{save}!Layer@{Layer}}
+\doxysubsubsection{\texorpdfstring{save()}{save()}}
+{\footnotesize\ttfamily virtual void Layer\+::save (\begin{DoxyParamCaption}\item[{std\+::ofstream \&}]{out }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Сериализует веса слоя в бинарный поток. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em out} & Выходной файловый поток. \\
+\hline
+\end{DoxyParams}
+
+
+Implemented in \mbox{\hyperlink{classDenseLayer_a30989a1e22871559042c2ececff68c85}{Dense\+Layer}}, and \mbox{\hyperlink{classSoftmaxLayer_a866c75ed8ac7e435d1747d7cecdc003d}{Softmax\+Layer}}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+include/\mbox{\hyperlink{Layer_8h}{Layer.\+h}}\end{DoxyCompactItemize}

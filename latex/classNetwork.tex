@@ -1,0 +1,214 @@
+\doxysection{Network Class Reference}
+\hypertarget{classNetwork}{}\label{classNetwork}\index{Network@{Network}}
+
+
+Нейронная сеть\+: собирает слои в цепочку, обучает и предсказывает.  
+
+
+
+
+{\ttfamily \#include $<$Network.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classNetwork_a9d506df5e985cc09684eec79a97e9745}{add\+\_\+layer}} (std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classLayer}{Layer}} $>$ layer)
+\begin{DoxyCompactList}\small\item\em Добавляет слой в конец сети. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} \mbox{\hyperlink{classNetwork_a422571e51927856da27fd25a448c4872}{predict}} (const \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} \&input)
+\begin{DoxyCompactList}\small\item\em Прямой проход\+: прогоняет вход через все слои. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classNetwork_a746a087f628c2685ed25983467b6d711}{train}} (const std\+::vector$<$ \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} $>$ \&images, const std\+::vector$<$ int $>$ \&labels, int epochs, int batch\+\_\+size, double learning\+\_\+rate)
+\begin{DoxyCompactList}\small\item\em Обучает сеть методом mini-\/batch SGD. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{classNetwork_a1d1e6707a1667293c9b68f5484c737f1}{evaluate}} (const std\+::vector$<$ \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} $>$ \&images, const std\+::vector$<$ int $>$ \&labels)
+\begin{DoxyCompactList}\small\item\em Вычисляет accuracy (\% правильных ответов) на данных. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classNetwork_ac69642dce78ab0afba2ffb74c28ae941}{save}} (const std\+::string \&filename) const
+\begin{DoxyCompactList}\small\item\em Сохраняет сеть в бинарный файл. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classNetwork_ac3cf648928c25f2e04672032d496f369}{load}} (const std\+::string \&filename)
+\begin{DoxyCompactList}\small\item\em Загружает сеть из бинарного файла. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Нейронная сеть\+: собирает слои в цепочку, обучает и предсказывает. 
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classNetwork_a9d506df5e985cc09684eec79a97e9745}\label{classNetwork_a9d506df5e985cc09684eec79a97e9745} 
+\index{Network@{Network}!add\_layer@{add\_layer}}
+\index{add\_layer@{add\_layer}!Network@{Network}}
+\doxysubsubsection{\texorpdfstring{add\_layer()}{add\_layer()}}
+{\footnotesize\ttfamily void Network\+::add\+\_\+layer (\begin{DoxyParamCaption}\item[{std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classLayer}{Layer}} $>$}]{layer }\end{DoxyParamCaption})}
+
+
+
+Добавляет слой в конец сети. 
+
+Добавляет слой в конец сети.  
+
+
+\begin{DoxyParams}{Parameters}
+{\em layer} & Слой (владение передаётся через std\+::move).\\
+\hline
+\end{DoxyParams}
+
+
+
+\begin{DoxyParams}{Parameters}
+{\em layer} & Слой (владение передаётся через std\+::move).\\
+\hline
+\end{DoxyParams}
+\Hypertarget{classNetwork_a1d1e6707a1667293c9b68f5484c737f1}\label{classNetwork_a1d1e6707a1667293c9b68f5484c737f1} 
+\index{Network@{Network}!evaluate@{evaluate}}
+\index{evaluate@{evaluate}!Network@{Network}}
+\doxysubsubsection{\texorpdfstring{evaluate()}{evaluate()}}
+{\footnotesize\ttfamily double Network\+::evaluate (\begin{DoxyParamCaption}\item[{const std\+::vector$<$ \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} $>$ \&}]{images,  }\item[{const std\+::vector$<$ int $>$ \&}]{labels }\end{DoxyParamCaption})}
+
+
+
+Вычисляет accuracy (\% правильных ответов) на данных. 
+
+Вычисляет accuracy (\% правильных ответов) на данных.  
+
+
+\begin{DoxyParams}{Parameters}
+{\em images} & Изображения для проверки. \\
+\hline
+{\em labels} & Правильные метки. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Accuracy в процентах (0–100).
+\end{DoxyReturn}
+
+
+
+\begin{DoxyParams}{Parameters}
+{\em images} & Изображения для проверки. \\
+\hline
+{\em labels} & Правильные метки. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Accuracy в процентах (0–100).
+\end{DoxyReturn}
+\Hypertarget{classNetwork_ac3cf648928c25f2e04672032d496f369}\label{classNetwork_ac3cf648928c25f2e04672032d496f369} 
+\index{Network@{Network}!load@{load}}
+\index{load@{load}!Network@{Network}}
+\doxysubsubsection{\texorpdfstring{load()}{load()}}
+{\footnotesize\ttfamily void Network\+::load (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{filename }\end{DoxyParamCaption})}
+
+
+
+Загружает сеть из бинарного файла. 
+
+Загружает сеть из бинарного файла.  
+
+
+\begin{DoxyParams}{Parameters}
+{\em filename} & Путь к файлу.\\
+\hline
+\end{DoxyParams}
+
+
+
+\begin{DoxyParams}{Parameters}
+{\em filename} & Путь к файлу.\\
+\hline
+\end{DoxyParams}
+\Hypertarget{classNetwork_a422571e51927856da27fd25a448c4872}\label{classNetwork_a422571e51927856da27fd25a448c4872} 
+\index{Network@{Network}!predict@{predict}}
+\index{predict@{predict}!Network@{Network}}
+\doxysubsubsection{\texorpdfstring{predict()}{predict()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} Network\+::predict (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} \&}]{input }\end{DoxyParamCaption})}
+
+
+
+Прямой проход\+: прогоняет вход через все слои. 
+
+Прямой проход\+: прогоняет вход через все слои.  
+
+
+\begin{DoxyParams}{Parameters}
+{\em input} & Входной вектор (для MNIST — 784 значения). \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Вектор вероятностей (для классификации — 10 чисел).
+\end{DoxyReturn}
+
+
+
+\begin{DoxyParams}{Parameters}
+{\em input} & Входной вектор (для MNIST — 784 значения). \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Вектор вероятностей (для классификации — 10 чисел).
+\end{DoxyReturn}
+\Hypertarget{classNetwork_ac69642dce78ab0afba2ffb74c28ae941}\label{classNetwork_ac69642dce78ab0afba2ffb74c28ae941} 
+\index{Network@{Network}!save@{save}}
+\index{save@{save}!Network@{Network}}
+\doxysubsubsection{\texorpdfstring{save()}{save()}}
+{\footnotesize\ttfamily void Network\+::save (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{filename }\end{DoxyParamCaption}) const}
+
+
+
+Сохраняет сеть в бинарный файл. 
+
+Сохраняет сеть в бинарный файл.  
+
+
+\begin{DoxyParams}{Parameters}
+{\em filename} & Путь к файлу.\\
+\hline
+\end{DoxyParams}
+
+
+
+\begin{DoxyParams}{Parameters}
+{\em filename} & Путь к файлу.\\
+\hline
+\end{DoxyParams}
+\Hypertarget{classNetwork_a746a087f628c2685ed25983467b6d711}\label{classNetwork_a746a087f628c2685ed25983467b6d711} 
+\index{Network@{Network}!train@{train}}
+\index{train@{train}!Network@{Network}}
+\doxysubsubsection{\texorpdfstring{train()}{train()}}
+{\footnotesize\ttfamily void Network\+::train (\begin{DoxyParamCaption}\item[{const std\+::vector$<$ \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} $>$ \&}]{images,  }\item[{const std\+::vector$<$ int $>$ \&}]{labels,  }\item[{int}]{epochs,  }\item[{int}]{batch\+\_\+size,  }\item[{double}]{learning\+\_\+rate }\end{DoxyParamCaption})}
+
+
+
+Обучает сеть методом mini-\/batch SGD. 
+
+Обучает сеть методом mini-\/batch SGD.  
+
+
+\begin{DoxyParams}{Parameters}
+{\em images} & Обучающие изображения. \\
+\hline
+{\em labels} & Метки классов (0–9). \\
+\hline
+{\em epochs} & Количество эпох. \\
+\hline
+{\em batch\+\_\+size} & Размер мини-\/батча. \\
+\hline
+{\em learning\+\_\+rate} & Скорость обучения.\\
+\hline
+\end{DoxyParams}
+
+
+
+\begin{DoxyParams}{Parameters}
+{\em images} & Обучающие изображения. \\
+\hline
+{\em labels} & Метки классов (0–9). \\
+\hline
+{\em epochs} & Количество эпох. \\
+\hline
+{\em batch\+\_\+size} & Размер мини-\/батча. \\
+\hline
+{\em learning\+\_\+rate} & Скорость обучения.\\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+include/\mbox{\hyperlink{Network_8h}{Network.\+h}}\item 
+src/\mbox{\hyperlink{Network_8cpp}{Network.\+cpp}}\end{DoxyCompactItemize}

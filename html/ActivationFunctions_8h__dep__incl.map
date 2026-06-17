@@ -1,0 +1,9 @@
+<map id="include/ActivationFunctions.h" name="include/ActivationFunctions.h">
+<area shape="rect" id="Node000001" title="Функции активации для нейронной сети." alt="" coords="186,5,379,31"/>
+<area shape="rect" id="Node000002" href="$ActivationFunctions_8cpp.html" title="Реализация функций активации (ReLU, Softmax)." alt="" coords="5,79,189,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="241,38,129,81,127,76,239,33"/>
+<area shape="rect" id="Node000003" href="$DenseLayer_8cpp.html" title="Реализация полносвязного слоя с ReLU." alt="" coords="213,79,352,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="285,44,285,79,280,79,280,44"/>
+<area shape="rect" id="Node000004" href="$SoftmaxLayer_8cpp.html" title="Реализация выходного Softmax&#45;слоя." alt="" coords="376,79,525,104"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="323,34,424,76,422,81,321,38"/>
+</map>

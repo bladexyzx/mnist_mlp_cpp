@@ -1,0 +1,30 @@
+<map id="include/Types.h" name="include/Types.h">
+<area shape="rect" id="Node000001" title="Алиасы типов для всей нейросети." alt="" coords="547,5,661,31"/>
+<area shape="rect" id="Node000002" href="$ActivationFunctions_8h.html" title="Функции активации для нейронной сети." alt="" coords="67,152,261,177"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="557,38,200,154,198,149,555,32"/>
+<area shape="rect" id="Node000006" href="$Layer_8h.html" title="Абстрактный базовый класс для всех слоёв нейросети." alt="" coords="504,79,613,104"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="591,44,568,80,564,77,587,41"/>
+<area shape="rect" id="Node000009" href="$Network_8h.html" title="Нейронная сеть — главный класс проекта." alt="" coords="639,152,766,177"/>
+<area shape="poly" id="edge16_Node000001_Node000009" title=" " alt="" coords="622,41,697,150,693,153,617,44"/>
+<area shape="rect" id="Node000011" href="$MnistLoader_8h.html" title="Загрузчик данных MNIST и PGM&#45;изображений." alt="" coords="763,79,911,104"/>
+<area shape="poly" id="edge14_Node000001_Node000011" title=" " alt="" coords="655,32,800,76,799,81,654,37"/>
+<area shape="rect" id="Node000003" href="$ActivationFunctions_8cpp.html" title="Реализация функций активации (ReLU, Softmax)." alt="" coords="5,225,189,251"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="145,190,110,227,106,223,142,186"/>
+<area shape="rect" id="Node000004" href="$DenseLayer_8cpp.html" title="Реализация полносвязного слоя с ReLU." alt="" coords="387,225,525,251"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="225,178,409,223,408,228,223,183"/>
+<area shape="rect" id="Node000005" href="$SoftmaxLayer_8cpp.html" title="Реализация выходного Softmax&#45;слоя." alt="" coords="213,225,363,251"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="197,182,269,223,266,227,194,186"/>
+<area shape="rect" id="Node000007" href="$DenseLayer_8h.html" title="Полносвязный (Dense) слой с активацией ReLU." alt="" coords="468,152,615,177"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="555,118,547,153,542,151,550,117"/>
+<area shape="poly" id="edge9_Node000006_Node000009" title=" " alt="" coords="595,108,680,149,678,154,593,112"/>
+<area shape="rect" id="Node000010" href="$SoftmaxLayer_8h.html" title="Выходной слой с активацией Softmax." alt="" coords="285,152,443,177"/>
+<area shape="poly" id="edge11_Node000006_Node000010" title=" " alt="" coords="516,111,397,154,395,149,514,106"/>
+<area shape="poly" id="edge7_Node000007_Node000004" title=" " alt="" coords="519,188,472,227,468,223,516,184"/>
+<area shape="rect" id="Node000008" href="$Network_8cpp.html" title="Реализация нейронной сети (обучение, предсказание, сериализация)." alt="" coords="550,225,669,251"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="564,185,600,223,596,227,560,189"/>
+<area shape="poly" id="edge10_Node000009_Node000008" title=" " alt="" coords="679,188,626,227,623,223,675,183"/>
+<area shape="poly" id="edge13_Node000010_Node000005" title=" " alt="" coords="344,189,302,227,299,223,340,185"/>
+<area shape="poly" id="edge12_Node000010_Node000008" title=" " alt="" coords="417,179,570,223,569,228,416,184"/>
+<area shape="rect" id="Node000012" href="$MnistLoader_8cpp.html" title="Реализация загрузки данных MNIST и PGM&#45;изображений." alt="" coords="791,152,929,177"/>
+<area shape="poly" id="edge15_Node000011_Node000012" title=" " alt="" coords="848,117,859,151,854,153,843,118"/>
+</map>

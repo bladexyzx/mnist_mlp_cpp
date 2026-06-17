@@ -1,0 +1,38 @@
+\doxysection{include/\+Types.h File Reference}
+\hypertarget{Types_8h}{}\label{Types_8h}\index{include/Types.h@{include/Types.h}}
+
+
+Алиасы типов для всей нейросети.  
+
+
+{\ttfamily \#include $<$vector$>$}\newline
+Include dependency graph for Types.\+h\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=165pt]{Types_8h__incl}
+\end{center}
+\end{figure}
+This graph shows which files directly or indirectly include this file\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{Types_8h__dep__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Typedefs}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{Types_8h_a1557a04e3559116988452dd30144fbf1}\label{Types_8h_a1557a04e3559116988452dd30144fbf1} 
+using {\bfseries Vec} = std\+::vector$<$ double $>$
+\begin{DoxyCompactList}\small\item\em Вектор вещественных чисел (входы, выходы, смещения, градиенты). \end{DoxyCompactList}\item 
+\Hypertarget{Types_8h_a78e8c65a563a19e3682a0859f07e4519}\label{Types_8h_a78e8c65a563a19e3682a0859f07e4519} 
+using {\bfseries Mat} = std\+::vector$<$ \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} $>$
+\begin{DoxyCompactList}\small\item\em Матрица (вектор векторов)\+: веса слоя, градиенты весов. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Алиасы типов для всей нейросети. 
+

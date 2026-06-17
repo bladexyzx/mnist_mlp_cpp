@@ -1,0 +1,5 @@
+<map id="DenseLayer" name="DenseLayer">
+<area shape="rect" id="Node000001" title="Полносвязный слой: output = ReLU(W · input + b)." alt="" coords="5,79,97,104"/>
+<area shape="rect" id="Node000002" href="$classLayer.html" title="Базовый (абстрактный) класс слоя." alt="" coords="24,5,79,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="54,44,54,79,49,79,49,44"/>
+</map>

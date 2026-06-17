@@ -1,0 +1,47 @@
+\doxysection{include/\+Mnist\+Loader.h File Reference}
+\hypertarget{MnistLoader_8h}{}\label{MnistLoader_8h}\index{include/MnistLoader.h@{include/MnistLoader.h}}
+
+
+Загрузчик данных MNIST и PGM-\/изображений.  
+
+
+{\ttfamily \#include "{}Types.\+h"{}}\newline
+{\ttfamily \#include $<$vector$>$}\newline
+{\ttfamily \#include $<$string$>$}\newline
+Include dependency graph for Mnist\+Loader.\+h\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=229pt]{MnistLoader_8h__incl}
+\end{center}
+\end{figure}
+This graph shows which files directly or indirectly include this file\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=191pt]{MnistLoader_8h__dep__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Namespaces}
+\begin{DoxyCompactItemize}
+\item 
+namespace \mbox{\hyperlink{namespaceMnistLoader}{Mnist\+Loader}}
+\begin{DoxyCompactList}\small\item\em Загрузка данных MNIST и утилиты для изображений. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+std\+::vector$<$ \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} $>$ \mbox{\hyperlink{namespaceMnistLoader_aebd03ac751420685ac3fddc2a28353c4}{Mnist\+Loader\+::load\+\_\+images}} (const std\+::string \&filename)
+\begin{DoxyCompactList}\small\item\em Загружает изображения из файла формата MNIST (idx). \end{DoxyCompactList}\item 
+std\+::vector$<$ int $>$ \mbox{\hyperlink{namespaceMnistLoader_a36a216c689adc2304c7c63a6189726ec}{Mnist\+Loader\+::load\+\_\+labels}} (const std\+::string \&filename)
+\begin{DoxyCompactList}\small\item\em Загружает метки из файла формата MNIST (idx). \end{DoxyCompactList}\item 
+\mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} \mbox{\hyperlink{namespaceMnistLoader_a3f2f1fd6199d629690413bc21c422199}{Mnist\+Loader\+::load\+\_\+pgm\+\_\+image}} (const std\+::string \&filename)
+\begin{DoxyCompactList}\small\item\em Загружает изображение из PGM-\/файла (P2 или P5). \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{namespaceMnistLoader_a3fcf082205b6f9cd9dc4ff393e382cf0}{Mnist\+Loader\+::print\+\_\+image}} (const \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} \&image, int width=28, int height=28)
+\begin{DoxyCompactList}\small\item\em Выводит изображение ASCII-\/символами в консоль. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Загрузчик данных MNIST и PGM-\/изображений. 
+

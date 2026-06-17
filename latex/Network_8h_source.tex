@@ -1,0 +1,38 @@
+\doxysection{Network.\+h}
+\hypertarget{Network_8h_source}{}\label{Network_8h_source}\index{include/Network.h@{include/Network.h}}
+\mbox{\hyperlink{Network_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Layer_8h}{Layer.h}}"{}}}
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Types_8h}{Types.h}}"{}}}
+\DoxyCodeLine{00009\ }
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#include\ <memory>}}
+\DoxyCodeLine{00013\ }
+\DoxyCodeLine{00017\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classNetwork}{Network}}\ \{}
+\DoxyCodeLine{00018\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00019\ \ \ \ \ \mbox{\hyperlink{classNetwork}{Network}}()\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00020\ }
+\DoxyCodeLine{00025\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classNetwork_a9d506df5e985cc09684eec79a97e9745}{add\_layer}}(std::unique\_ptr<Layer>\ layer);}
+\DoxyCodeLine{00026\ }
+\DoxyCodeLine{00032\ \ \ \ \ \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}}\ \mbox{\hyperlink{classNetwork_a422571e51927856da27fd25a448c4872}{predict}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}}\&\ input);}
+\DoxyCodeLine{00033\ }
+\DoxyCodeLine{00042\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classNetwork_a746a087f628c2685ed25983467b6d711}{train}}(\textcolor{keyword}{const}\ std::vector<Vec>\&\ images,}
+\DoxyCodeLine{00043\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ std::vector<int>\&\ labels,}
+\DoxyCodeLine{00044\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ epochs,\ \textcolor{keywordtype}{int}\ batch\_size,\ \textcolor{keywordtype}{double}\ learning\_rate);}
+\DoxyCodeLine{00045\ }
+\DoxyCodeLine{00052\ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{classNetwork_a1d1e6707a1667293c9b68f5484c737f1}{evaluate}}(\textcolor{keyword}{const}\ std::vector<Vec>\&\ images,}
+\DoxyCodeLine{00053\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ std::vector<int>\&\ labels);}
+\DoxyCodeLine{00054\ }
+\DoxyCodeLine{00059\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classNetwork_ac69642dce78ab0afba2ffb74c28ae941}{save}}(\textcolor{keyword}{const}\ std::string\&\ filename)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00060\ }
+\DoxyCodeLine{00065\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classNetwork_ac3cf648928c25f2e04672032d496f369}{load}}(\textcolor{keyword}{const}\ std::string\&\ filename);}
+\DoxyCodeLine{00066\ }
+\DoxyCodeLine{00067\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00068\ \ \ \ \ std::vector<std::unique\_ptr<Layer>>\ layers\_;\ }
+\DoxyCodeLine{00069\ \};}
+
+\end{DoxyCode}

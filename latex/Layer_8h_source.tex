@@ -1,0 +1,32 @@
+\doxysection{Layer.\+h}
+\hypertarget{Layer_8h_source}{}\label{Layer_8h_source}\index{include/Layer.h@{include/Layer.h}}
+\mbox{\hyperlink{Layer_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Types_8h}{Types.h}}"{}}}
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ <fstream>}}
+\DoxyCodeLine{00009\ }
+\DoxyCodeLine{00017\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classLayer}{Layer}}\ \{}
+\DoxyCodeLine{00018\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00019\ \ \ \ \ \textcolor{keyword}{virtual}\ \mbox{\hyperlink{classLayer}{\string~Layer}}()\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00020\ }
+\DoxyCodeLine{00026\ \ \ \ \ \textcolor{keyword}{virtual}\ \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}}\ \mbox{\hyperlink{classLayer_a8457ce2b915096e415caa6340300d323}{forward}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}}\&\ input)\ =\ 0;}
+\DoxyCodeLine{00027\ }
+\DoxyCodeLine{00033\ \ \ \ \ \textcolor{keyword}{virtual}\ \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}}\ \mbox{\hyperlink{classLayer_a7ab9d24015fffb4960f37d5db18e2fad}{backward}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}}\&\ grad\_output)\ =\ 0;}
+\DoxyCodeLine{00034\ }
+\DoxyCodeLine{00040\ \ \ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classLayer_a2ffd2bb216ca2e8d1fad2e0d7d059a9d}{apply\_gradients}}(\textcolor{keywordtype}{double}\ learning\_rate,\ \textcolor{keywordtype}{int}\ batch\_size)\ =\ 0;}
+\DoxyCodeLine{00041\ }
+\DoxyCodeLine{00046\ \ \ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classLayer_a2409da4d4548ae464822712e39031ca0}{save}}(std::ofstream\&\ out)\ \textcolor{keyword}{const}\ =\ 0;}
+\DoxyCodeLine{00047\ }
+\DoxyCodeLine{00052\ \ \ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classLayer_ad35575da326d7bac70e4d38ed20ee67b}{load}}(std::ifstream\&\ in)\ =\ 0;}
+\DoxyCodeLine{00053\ }
+\DoxyCodeLine{00058\ \ \ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classLayer_a56f388cc14bffd8a41e2df827f8c20d5}{get\_type}}()\ \textcolor{keyword}{const}\ =\ 0;}
+\DoxyCodeLine{00059\ }
+\DoxyCodeLine{00061\ \ \ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classLayer_afd777585b721cd5ceb1c62a47d4fb7e7}{get\_input\_size}}()\ \textcolor{keyword}{const}\ =\ 0;}
+\DoxyCodeLine{00062\ }
+\DoxyCodeLine{00064\ \ \ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classLayer_aa86fb41e5f6531772bbedaba7543408d}{get\_output\_size}}()\ \textcolor{keyword}{const}\ =\ 0;}
+\DoxyCodeLine{00065\ \};}
+
+\end{DoxyCode}

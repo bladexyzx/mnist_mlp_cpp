@@ -1,0 +1,212 @@
+\doxysection{Softmax\+Layer Class Reference}
+\hypertarget{classSoftmaxLayer}{}\label{classSoftmaxLayer}\index{SoftmaxLayer@{SoftmaxLayer}}
+
+
+Выходной слой\+: output = softmax(W · input + b).  
+
+
+
+
+{\ttfamily \#include $<$Softmax\+Layer.\+h$>$}
+
+
+
+Inheritance diagram for Softmax\+Layer\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=157pt]{classSoftmaxLayer__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Softmax\+Layer\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=157pt]{classSoftmaxLayer__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classSoftmaxLayer_a397f9e2f737e0a0d863afd8635214a8c}{Softmax\+Layer}} (int input\+\_\+size, int output\+\_\+size)
+\begin{DoxyCompactList}\small\item\em Создаёт Softmax-\/слой. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} \mbox{\hyperlink{classSoftmaxLayer_aa8d28871bb6e10a5486f2d5368443447}{forward}} (const \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} \&input) override
+\item 
+\mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} \mbox{\hyperlink{classSoftmaxLayer_af5d7019ea7bc74dfae97d010aaee9064}{backward}} (const \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} \&grad\+\_\+output) override
+\item 
+void \mbox{\hyperlink{classSoftmaxLayer_a9ca18b2af859086e07b7036f71ccd7f5}{apply\+\_\+gradients}} (double learning\+\_\+rate, int batch\+\_\+size) override
+\item 
+void \mbox{\hyperlink{classSoftmaxLayer_a866c75ed8ac7e435d1747d7cecdc003d}{save}} (std\+::ofstream \&out) const override
+\item 
+void \mbox{\hyperlink{classSoftmaxLayer_a8e5738f8f257c0f2281d637fffcdd593}{load}} (std\+::ifstream \&in) override
+\item 
+int \mbox{\hyperlink{classSoftmaxLayer_ad571b306ff9a2cc03cb7b8b7a9bfb6cc}{get\+\_\+type}} () const override
+\begin{DoxyCompactList}\small\item\em Возвращает числовой идентификатор типа слоя. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classSoftmaxLayer_aaa203f65a36ba17b5e57967fcfd02d97}{get\+\_\+input\+\_\+size}} () const override
+\begin{DoxyCompactList}\small\item\em Количество входов слоя. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classSoftmaxLayer_a25d55d9d167f2be3c0f5febf6629eeef}{get\+\_\+output\+\_\+size}} () const override
+\begin{DoxyCompactList}\small\item\em Количество выходов слоя. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Выходной слой\+: output = softmax(W · input + b). 
+
+Ставится последним в сети. Превращает логиты в вероятности для каждого класса. При использовании с Cross-\/\+Entropy loss градиент упрощается до (output − target). 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classSoftmaxLayer_a397f9e2f737e0a0d863afd8635214a8c}\label{classSoftmaxLayer_a397f9e2f737e0a0d863afd8635214a8c} 
+\index{SoftmaxLayer@{SoftmaxLayer}!SoftmaxLayer@{SoftmaxLayer}}
+\index{SoftmaxLayer@{SoftmaxLayer}!SoftmaxLayer@{SoftmaxLayer}}
+\doxysubsubsection{\texorpdfstring{SoftmaxLayer()}{SoftmaxLayer()}}
+{\footnotesize\ttfamily Softmax\+Layer\+::\+Softmax\+Layer (\begin{DoxyParamCaption}\item[{int}]{input\+\_\+size,  }\item[{int}]{output\+\_\+size }\end{DoxyParamCaption})}
+
+
+
+Создаёт Softmax-\/слой. 
+
+Создаёт Softmax-\/слой.  
+
+
+\begin{DoxyParams}{Parameters}
+{\em input\+\_\+size} & Количество входов. \\
+\hline
+{\em output\+\_\+size} & Количество выходных классов.\\
+\hline
+\end{DoxyParams}
+
+
+
+\begin{DoxyParams}{Parameters}
+{\em input\+\_\+size} & Количество входов. \\
+\hline
+{\em output\+\_\+size} & Количество выходных классов.\\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classSoftmaxLayer_a9ca18b2af859086e07b7036f71ccd7f5}\label{classSoftmaxLayer_a9ca18b2af859086e07b7036f71ccd7f5} 
+\index{SoftmaxLayer@{SoftmaxLayer}!apply\_gradients@{apply\_gradients}}
+\index{apply\_gradients@{apply\_gradients}!SoftmaxLayer@{SoftmaxLayer}}
+\doxysubsubsection{\texorpdfstring{apply\_gradients()}{apply\_gradients()}}
+{\footnotesize\ttfamily void Softmax\+Layer\+::apply\+\_\+gradients (\begin{DoxyParamCaption}\item[{double}]{learning\+\_\+rate,  }\item[{int}]{batch\+\_\+size }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+
+
+
+
+Implements \mbox{\hyperlink{classLayer_a2ffd2bb216ca2e8d1fad2e0d7d059a9d}{Layer}}.
+
+\Hypertarget{classSoftmaxLayer_af5d7019ea7bc74dfae97d010aaee9064}\label{classSoftmaxLayer_af5d7019ea7bc74dfae97d010aaee9064} 
+\index{SoftmaxLayer@{SoftmaxLayer}!backward@{backward}}
+\index{backward@{backward}!SoftmaxLayer@{SoftmaxLayer}}
+\doxysubsubsection{\texorpdfstring{backward()}{backward()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} Softmax\+Layer\+::backward (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} \&}]{grad\+\_\+output }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+
+
+
+
+Implements \mbox{\hyperlink{classLayer_a7ab9d24015fffb4960f37d5db18e2fad}{Layer}}.
+
+\Hypertarget{classSoftmaxLayer_aa8d28871bb6e10a5486f2d5368443447}\label{classSoftmaxLayer_aa8d28871bb6e10a5486f2d5368443447} 
+\index{SoftmaxLayer@{SoftmaxLayer}!forward@{forward}}
+\index{forward@{forward}!SoftmaxLayer@{SoftmaxLayer}}
+\doxysubsubsection{\texorpdfstring{forward()}{forward()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} Softmax\+Layer\+::forward (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} \&}]{input }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+
+
+
+
+Implements \mbox{\hyperlink{classLayer_a8457ce2b915096e415caa6340300d323}{Layer}}.
+
+\Hypertarget{classSoftmaxLayer_aaa203f65a36ba17b5e57967fcfd02d97}\label{classSoftmaxLayer_aaa203f65a36ba17b5e57967fcfd02d97} 
+\index{SoftmaxLayer@{SoftmaxLayer}!get\_input\_size@{get\_input\_size}}
+\index{get\_input\_size@{get\_input\_size}!SoftmaxLayer@{SoftmaxLayer}}
+\doxysubsubsection{\texorpdfstring{get\_input\_size()}{get\_input\_size()}}
+{\footnotesize\ttfamily int Softmax\+Layer\+::get\+\_\+input\+\_\+size (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Количество входов слоя. 
+
+
+
+Implements \mbox{\hyperlink{classLayer_afd777585b721cd5ceb1c62a47d4fb7e7}{Layer}}.
+
+\Hypertarget{classSoftmaxLayer_a25d55d9d167f2be3c0f5febf6629eeef}\label{classSoftmaxLayer_a25d55d9d167f2be3c0f5febf6629eeef} 
+\index{SoftmaxLayer@{SoftmaxLayer}!get\_output\_size@{get\_output\_size}}
+\index{get\_output\_size@{get\_output\_size}!SoftmaxLayer@{SoftmaxLayer}}
+\doxysubsubsection{\texorpdfstring{get\_output\_size()}{get\_output\_size()}}
+{\footnotesize\ttfamily int Softmax\+Layer\+::get\+\_\+output\+\_\+size (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Количество выходов слоя. 
+
+
+
+Implements \mbox{\hyperlink{classLayer_aa86fb41e5f6531772bbedaba7543408d}{Layer}}.
+
+\Hypertarget{classSoftmaxLayer_ad571b306ff9a2cc03cb7b8b7a9bfb6cc}\label{classSoftmaxLayer_ad571b306ff9a2cc03cb7b8b7a9bfb6cc} 
+\index{SoftmaxLayer@{SoftmaxLayer}!get\_type@{get\_type}}
+\index{get\_type@{get\_type}!SoftmaxLayer@{SoftmaxLayer}}
+\doxysubsubsection{\texorpdfstring{get\_type()}{get\_type()}}
+{\footnotesize\ttfamily int Softmax\+Layer\+::get\+\_\+type (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Возвращает числовой идентификатор типа слоя. 
+
+\begin{DoxyReturn}{Returns}
+0 — Dense, 1 — Softmax. 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{classLayer_a56f388cc14bffd8a41e2df827f8c20d5}{Layer}}.
+
+\Hypertarget{classSoftmaxLayer_a8e5738f8f257c0f2281d637fffcdd593}\label{classSoftmaxLayer_a8e5738f8f257c0f2281d637fffcdd593} 
+\index{SoftmaxLayer@{SoftmaxLayer}!load@{load}}
+\index{load@{load}!SoftmaxLayer@{SoftmaxLayer}}
+\doxysubsubsection{\texorpdfstring{load()}{load()}}
+{\footnotesize\ttfamily void Softmax\+Layer\+::load (\begin{DoxyParamCaption}\item[{std\+::ifstream \&}]{in }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+
+
+
+
+Implements \mbox{\hyperlink{classLayer_ad35575da326d7bac70e4d38ed20ee67b}{Layer}}.
+
+\Hypertarget{classSoftmaxLayer_a866c75ed8ac7e435d1747d7cecdc003d}\label{classSoftmaxLayer_a866c75ed8ac7e435d1747d7cecdc003d} 
+\index{SoftmaxLayer@{SoftmaxLayer}!save@{save}}
+\index{save@{save}!SoftmaxLayer@{SoftmaxLayer}}
+\doxysubsubsection{\texorpdfstring{save()}{save()}}
+{\footnotesize\ttfamily void Softmax\+Layer\+::save (\begin{DoxyParamCaption}\item[{std\+::ofstream \&}]{out }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+
+
+
+
+Implements \mbox{\hyperlink{classLayer_a2409da4d4548ae464822712e39031ca0}{Layer}}.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+include/\mbox{\hyperlink{SoftmaxLayer_8h}{Softmax\+Layer.\+h}}\item 
+src/\mbox{\hyperlink{SoftmaxLayer_8cpp}{Softmax\+Layer.\+cpp}}\end{DoxyCompactItemize}

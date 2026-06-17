@@ -1,0 +1,38 @@
+\doxysection{Softmax\+Layer.\+h}
+\hypertarget{SoftmaxLayer_8h_source}{}\label{SoftmaxLayer_8h_source}\index{include/SoftmaxLayer.h@{include/SoftmaxLayer.h}}
+\mbox{\hyperlink{SoftmaxLayer_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Layer_8h}{Layer.h}}"{}}}
+\DoxyCodeLine{00008\ }
+\DoxyCodeLine{00016\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classSoftmaxLayer}{SoftmaxLayer}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{classLayer}{Layer}}\ \{}
+\DoxyCodeLine{00017\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00023\ \ \ \ \ \mbox{\hyperlink{classSoftmaxLayer}{SoftmaxLayer}}(\textcolor{keywordtype}{int}\ input\_size,\ \textcolor{keywordtype}{int}\ output\_size);}
+\DoxyCodeLine{00024\ }
+\DoxyCodeLine{00025\ \ \ \ \ \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}}\ \mbox{\hyperlink{classSoftmaxLayer_aa8d28871bb6e10a5486f2d5368443447}{forward}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}}\&\ input)\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00026\ \ \ \ \ \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}}\ \mbox{\hyperlink{classSoftmaxLayer_af5d7019ea7bc74dfae97d010aaee9064}{backward}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}}\&\ grad\_output)\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00027\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classSoftmaxLayer_a9ca18b2af859086e07b7036f71ccd7f5}{apply\_gradients}}(\textcolor{keywordtype}{double}\ learning\_rate,\ \textcolor{keywordtype}{int}\ batch\_size)\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00028\ }
+\DoxyCodeLine{00029\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classSoftmaxLayer_a866c75ed8ac7e435d1747d7cecdc003d}{save}}(std::ofstream\&\ out)\ \textcolor{keyword}{const\ override};}
+\DoxyCodeLine{00030\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classSoftmaxLayer_a8e5738f8f257c0f2281d637fffcdd593}{load}}(std::ifstream\&\ in)\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00031\ }
+\DoxyCodeLine{00032\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classSoftmaxLayer_ad571b306ff9a2cc03cb7b8b7a9bfb6cc}{get\_type}}()\textcolor{keyword}{\ const\ override\ }\{\ \textcolor{keywordflow}{return}\ 1;\ \}}
+\DoxyCodeLine{00033\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classSoftmaxLayer_aaa203f65a36ba17b5e57967fcfd02d97}{get\_input\_size}}()\textcolor{keyword}{\ const\ override\ }\{\ \textcolor{keywordflow}{return}\ input\_size\_;\ \}}
+\DoxyCodeLine{00034\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classSoftmaxLayer_a25d55d9d167f2be3c0f5febf6629eeef}{get\_output\_size}}()\textcolor{keyword}{\ const\ override\ }\{\ \textcolor{keywordflow}{return}\ output\_size\_;\ \}}
+\DoxyCodeLine{00035\ }
+\DoxyCodeLine{00036\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00037\ \ \ \ \ \textcolor{keywordtype}{int}\ input\_size\_;}
+\DoxyCodeLine{00038\ \ \ \ \ \textcolor{keywordtype}{int}\ output\_size\_;}
+\DoxyCodeLine{00039\ }
+\DoxyCodeLine{00040\ \ \ \ \ \mbox{\hyperlink{Types_8h_a78e8c65a563a19e3682a0859f07e4519}{Mat}}\ weights\_;\ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00041\ \ \ \ \ \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}}\ biases\_;\ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00042\ }
+\DoxyCodeLine{00043\ \ \ \ \ \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}}\ last\_input\_;\ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00044\ }
+\DoxyCodeLine{00045\ \ \ \ \ \mbox{\hyperlink{Types_8h_a78e8c65a563a19e3682a0859f07e4519}{Mat}}\ grad\_weights\_;\ \ \ \ \ \ }
+\DoxyCodeLine{00046\ \ \ \ \ \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}}\ grad\_biases\_;\ \ \ \ \ \ \ }
+\DoxyCodeLine{00047\ \};}
+
+\end{DoxyCode}

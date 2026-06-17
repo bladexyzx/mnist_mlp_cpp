@@ -1,0 +1,150 @@
+\doxysection{Mnist\+Loader Namespace Reference}
+\hypertarget{namespaceMnistLoader}{}\label{namespaceMnistLoader}\index{MnistLoader@{MnistLoader}}
+
+
+Загрузка данных MNIST и утилиты для изображений.  
+
+
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+std\+::vector$<$ \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} $>$ \mbox{\hyperlink{namespaceMnistLoader_aebd03ac751420685ac3fddc2a28353c4}{load\+\_\+images}} (const std\+::string \&filename)
+\begin{DoxyCompactList}\small\item\em Загружает изображения из файла формата MNIST (idx). \end{DoxyCompactList}\item 
+std\+::vector$<$ int $>$ \mbox{\hyperlink{namespaceMnistLoader_a36a216c689adc2304c7c63a6189726ec}{load\+\_\+labels}} (const std\+::string \&filename)
+\begin{DoxyCompactList}\small\item\em Загружает метки из файла формата MNIST (idx). \end{DoxyCompactList}\item 
+\mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} \mbox{\hyperlink{namespaceMnistLoader_a3f2f1fd6199d629690413bc21c422199}{load\+\_\+pgm\+\_\+image}} (const std\+::string \&filename)
+\begin{DoxyCompactList}\small\item\em Загружает изображение из PGM-\/файла (P2 или P5). \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{namespaceMnistLoader_a3fcf082205b6f9cd9dc4ff393e382cf0}{print\+\_\+image}} (const \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} \&image, int width=28, int height=28)
+\begin{DoxyCompactList}\small\item\em Выводит изображение ASCII-\/символами в консоль. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Загрузка данных MNIST и утилиты для изображений. 
+
+\doxysubsection{Function Documentation}
+\Hypertarget{namespaceMnistLoader_aebd03ac751420685ac3fddc2a28353c4}\label{namespaceMnistLoader_aebd03ac751420685ac3fddc2a28353c4} 
+\index{MnistLoader@{MnistLoader}!load\_images@{load\_images}}
+\index{load\_images@{load\_images}!MnistLoader@{MnistLoader}}
+\doxysubsubsection{\texorpdfstring{load\_images()}{load\_images()}}
+{\footnotesize\ttfamily std\+::vector$<$ \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} $>$ Mnist\+Loader\+::load\+\_\+images (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{filename }\end{DoxyParamCaption})}
+
+
+
+Загружает изображения из файла формата MNIST (idx). 
+
+Загружает изображения из файла формата MNIST (idx).  
+
+
+\begin{DoxyParams}{Parameters}
+{\em filename} & Путь к файлу (например, train-\/images-\/idx3-\/ubyte). \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Вектор изображений, каждое — Vec из 784 значений \mbox{[}0.\+0, 1.\+0\mbox{]}.
+\end{DoxyReturn}
+
+
+
+\begin{DoxyParams}{Parameters}
+{\em filename} & Путь к файлу (например, train-\/images-\/idx3-\/ubyte). \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Вектор изображений, каждое — Vec из 784 значений \mbox{[}0.\+0, 1.\+0\mbox{]}.
+\end{DoxyReturn}
+\Hypertarget{namespaceMnistLoader_a36a216c689adc2304c7c63a6189726ec}\label{namespaceMnistLoader_a36a216c689adc2304c7c63a6189726ec} 
+\index{MnistLoader@{MnistLoader}!load\_labels@{load\_labels}}
+\index{load\_labels@{load\_labels}!MnistLoader@{MnistLoader}}
+\doxysubsubsection{\texorpdfstring{load\_labels()}{load\_labels()}}
+{\footnotesize\ttfamily std\+::vector$<$ int $>$ Mnist\+Loader\+::load\+\_\+labels (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{filename }\end{DoxyParamCaption})}
+
+
+
+Загружает метки из файла формата MNIST (idx). 
+
+Загружает метки из файла формата MNIST (idx).  
+
+
+\begin{DoxyParams}{Parameters}
+{\em filename} & Путь к файлу (например, train-\/labels-\/idx1-\/ubyte). \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Вектор меток (0–9).
+\end{DoxyReturn}
+
+
+
+\begin{DoxyParams}{Parameters}
+{\em filename} & Путь к файлу (например, train-\/labels-\/idx1-\/ubyte). \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Вектор меток (0–9).
+\end{DoxyReturn}
+\Hypertarget{namespaceMnistLoader_a3f2f1fd6199d629690413bc21c422199}\label{namespaceMnistLoader_a3f2f1fd6199d629690413bc21c422199} 
+\index{MnistLoader@{MnistLoader}!load\_pgm\_image@{load\_pgm\_image}}
+\index{load\_pgm\_image@{load\_pgm\_image}!MnistLoader@{MnistLoader}}
+\doxysubsubsection{\texorpdfstring{load\_pgm\_image()}{load\_pgm\_image()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} Mnist\+Loader\+::load\+\_\+pgm\+\_\+image (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{filename }\end{DoxyParamCaption})}
+
+
+
+Загружает изображение из PGM-\/файла (P2 или P5). 
+
+Загружает изображение из PGM-\/файла (P2 или P5).  
+
+Масштабирует до 28×28 методом ближайшего соседа при необходимости.
+
+
+\begin{DoxyParams}{Parameters}
+{\em filename} & Путь к PGM-\/файлу. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Vec из 784 нормализованных значений \mbox{[}0.\+0, 1.\+0\mbox{]}.
+\end{DoxyReturn}
+
+
+Масштабирует до 28×28 методом ближайшего соседа при необходимости.
+
+
+\begin{DoxyParams}{Parameters}
+{\em filename} & Путь к PGM-\/файлу. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Vec из 784 нормализованных значений \mbox{[}0.\+0, 1.\+0\mbox{]}.
+\end{DoxyReturn}
+\Hypertarget{namespaceMnistLoader_a3fcf082205b6f9cd9dc4ff393e382cf0}\label{namespaceMnistLoader_a3fcf082205b6f9cd9dc4ff393e382cf0} 
+\index{MnistLoader@{MnistLoader}!print\_image@{print\_image}}
+\index{print\_image@{print\_image}!MnistLoader@{MnistLoader}}
+\doxysubsubsection{\texorpdfstring{print\_image()}{print\_image()}}
+{\footnotesize\ttfamily void Mnist\+Loader\+::print\+\_\+image (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{Types_8h_a1557a04e3559116988452dd30144fbf1}{Vec}} \&}]{image,  }\item[{int}]{width = {\ttfamily 28},  }\item[{int}]{height = {\ttfamily 28} }\end{DoxyParamCaption})}
+
+
+
+Выводит изображение ASCII-\/символами в консоль. 
+
+Выводит изображение ASCII-\/символами в консоль.  
+
+
+\begin{DoxyParams}{Parameters}
+{\em image} & Вектор пикселей \mbox{[}0.\+0, 1.\+0\mbox{]}. \\
+\hline
+{\em width} & Ширина изображения (по умолчанию 28). \\
+\hline
+{\em height} & Высота изображения (по умолчанию 28).\\
+\hline
+\end{DoxyParams}
+
+
+
+\begin{DoxyParams}{Parameters}
+{\em image} & Вектор пикселей \mbox{[}0.\+0, 1.\+0\mbox{]}. \\
+\hline
+{\em width} & Ширина изображения (по умолчанию 28). \\
+\hline
+{\em height} & Высота изображения (по умолчанию 28).\\
+\hline
+\end{DoxyParams}

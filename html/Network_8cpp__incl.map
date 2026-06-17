@@ -1,0 +1,36 @@
+<map id="src/Network.cpp" name="src/Network.cpp">
+<area shape="rect" id="Node000001" title="Реализация нейронной сети (обучение, предсказание, сериализация)." alt="" coords="449,5,568,31"/>
+<area shape="rect" id="Node000002" href="$Network_8h.html" title="Нейронная сеть — главный класс проекта." alt="" coords="50,79,133,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="450,31,147,81,146,76,449,25"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="334,225,401,251"/>
+<area shape="poly" id="edge15_Node000001_Node000006" title=" " alt="" coords="501,32,463,80,417,153,382,215,377,212,412,150,459,77,497,29"/>
+<area shape="rect" id="Node000009" href="$DenseLayer_8h.html" title="Полносвязный (Dense) слой с активацией ReLU." alt="" coords="295,79,397,104"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="484,33,386,75,384,71,482,28"/>
+<area shape="rect" id="Node000010" href="$SoftmaxLayer_8h.html" title="Выходной слой с активацией Softmax." alt="" coords="157,79,271,104"/>
+<area shape="poly" id="edge12_Node000001_Node000010" title=" " alt="" coords="462,33,276,78,274,73,461,28"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="473,79,545,104"/>
+<area shape="poly" id="edge14_Node000001_Node000011" title=" " alt="" coords="511,31,511,65,506,65,506,31"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="569,79,643,104"/>
+<area shape="poly" id="edge16_Node000001_Node000012" title=" " alt="" coords="526,29,580,68,577,72,523,33"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="668,79,736,104"/>
+<area shape="poly" id="edge17_Node000001_Node000013" title=" " alt="" coords="541,28,659,71,657,76,539,33"/>
+<area shape="rect" id="Node000014" title=" " alt="" coords="760,79,825,104"/>
+<area shape="poly" id="edge18_Node000001_Node000014" title=" " alt="" coords="556,28,747,76,746,81,555,33"/>
+<area shape="rect" id="Node000015" title=" " alt="" coords="850,79,909,104"/>
+<area shape="poly" id="edge19_Node000001_Node000015" title=" " alt="" coords="569,26,689,46,837,76,836,81,688,51,568,31"/>
+<area shape="rect" id="Node000003" href="$Layer_8h.html" title="Абстрактный базовый класс для всех слоёв нейросети." alt="" coords="245,152,309,177"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="122,102,235,145,233,149,120,107"/>
+<area shape="rect" id="Node000004" href="$Types_8h.html" title="Алиасы типов для всей нейросети." alt="" coords="173,225,241,251"/>
+<area shape="poly" id="edge6_Node000002_Node000004" title=" " alt="" coords="120,102,153,121,184,150,200,181,207,211,202,212,195,183,180,154,150,126,117,106"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="66,299,125,324"/>
+<area shape="poly" id="edge7_Node000002_Node000005" title=" " alt="" coords="65,106,35,125,22,138,11,153,8,164,11,177,24,208,41,239,78,287,73,290,37,241,19,211,6,178,3,164,6,151,17,135,32,121,63,102"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="21,152,76,177"/>
+<area shape="poly" id="edge8_Node000002_Node000007" title=" " alt="" coords="87,106,65,142,60,139,82,103"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="101,152,170,177"/>
+<area shape="poly" id="edge9_Node000002_Node000008" title=" " alt="" coords="101,103,123,139,119,142,96,106"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="267,180,230,217,226,214,263,176"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="293,175,343,214,340,219,290,179"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="191,253,127,293,124,289,188,248"/>
+<area shape="poly" id="edge11_Node000009_Node000003" title=" " alt="" coords="336,106,299,144,295,140,333,102"/>
+<area shape="poly" id="edge13_Node000010_Node000003" title=" " alt="" coords="226,103,259,140,255,143,222,106"/>
+</map>
